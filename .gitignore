@@ -1,0 +1,18 @@
+# Bun development dependencies and browser build products
+node_modules/
+dist/
+.prettier-cache
+
+# Rebuilt game assets, local toolchain, analysis scratch and isolated test fixtures
+assets/
+generated/
+*.wz.json
+*.tmp
+
+# Player data and packet traces are not source; export important progress separately
+kms111-save.json
+traces/
+.DS_Store
+
+# Image search scratch is not part of the game
+image-search/
